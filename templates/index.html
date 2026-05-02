@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Forex Fundamental Analyzer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <main>
+        <section class="hero">
+            <div>
+                <p class="tag">USDJPY · GBPUSD · XAUUSD · BTCUSD</p>
+                <h1>Forex Fundamental Analyzer</h1>
+                <p>Trusted market data converted into fundamental trading bias.</p>
+            </div>
+            <button id="runBtn" onclick="runAnalysis()">Run Analysis</button>
+        </section>
+
+        <section class="card status-card">
+            <div>
+                <span class="label">Summary</span>
+                <h2 id="summary">Click Run Analysis to start.</h2>
+            </div>
+            <div>
+                <span class="label">Last Updated</span>
+                <p id="updated">Not updated yet</p>
+            </div>
+        </section>
+
+        <section class="grid">
+            <div class="card">
+                <h2>Asset Scores</h2>
+                <div id="assetScores"></div>
+            </div>
+            <div class="card">
+                <h2>Pair Bias</h2>
+                <div class="table-wrap">
+                    <table>
+                        <thead><tr><th>Pair</th><th>Bias</th><th>Score</th><th>Confidence</th><th>Technical Confirmation</th></tr></thead>
+                        <tbody id="pairTable"><tr><td colspan="5">No analysis yet.</td></tr></tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>US Treasury Yields</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Yield</th><th>Value</th><th>Date</th><th>Source</th></tr></thead>
+                    <tbody id="yieldData"><tr><td colspan="4">No yield data loaded.</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Live Economic Events Used</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Time</th><th>Country</th><th>Event</th><th>Actual</th><th>Forecast</th><th>Previous</th><th>Impact</th></tr></thead>
+                    <tbody id="calendarEvents"><tr><td colspan="7">No calendar events loaded.</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Market News Used</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Time</th><th>Source</th><th>Headline</th><th>Sentiment</th></tr></thead>
+                    <tbody id="marketNews"><tr><td colspan="4">No market news loaded.</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Reasons Behind the Bias</h2>
+            <ul id="reasons"><li>No reasons yet.</li></ul>
+        </section>
+
+        <section class="card">
+            <h2>Analysis History</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead><tr><th>Time</th><th>USDJPY</th><th>GBPUSD</th><th>XAUUSD</th><th>BTCUSD</th></tr></thead>
+                    <tbody id="history"><tr><td colspan="5">No history yet.</td></tr></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+    <script src="/static/script.js"></script>
+</body>
+</html>
